@@ -1,0 +1,20 @@
+@font-face{font-family:'Zilla';src:url(../fonts/zilla-slab-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Work';src:url(../fonts/work-sans-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body,h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0}ul,ol{padding:0;list-style:none}img{display:block;max-width:100%;height:auto;object-fit:cover}a{color:inherit}h1,h2,h3{text-wrap:balance;overflow-wrap:break-word}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:10px;z-index:99}:focus-visible{outline:3px solid currentColor;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--g:#0d4441;--y:#f3b72f;--m:#dff0ea}
+body{font:400 1.06rem/1.6 Work,sans-serif;color:#12302e;background:#fff}h1,h2,h3{font-family:Zilla,serif;font-weight:700;line-height:1.08}h1{font-size:clamp(2.4rem,5vw,4.2rem)}h2{font-size:clamp(1.9rem,3.6vw,3rem)}h3{font-size:1.45rem}
+.w{width:min(1100px,100% - 40px);margin-inline:auto}
+.bar{background:var(--y);text-align:center;padding:9px;font-weight:600}.bar a{white-space:nowrap}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:18px 0;gap:10px}.lo{font:700 1.6rem/1 Zilla,serif;color:var(--g);text-decoration:none}.lo small{font:500 .9rem Work;display:block;margin-top:4px}nav a{text-decoration:none;margin-left:28px;font-weight:500}nav a[aria-current]{color:#0d7a6e;text-decoration:underline;text-underline-offset:6px}header button{background:var(--m);border:0;border-radius:8px;padding:11px 15px}
+@media(max-width:720px){nav{display:none;width:100%}nav.open{display:block}nav a{display:block;margin:0;padding:12px 0}}@media(min-width:721px){header button{display:none}}
+.pan{position:relative}.pan>img{object-position:50% 0;width:100%;height:min(66vh,620px)}.pan .c{background:var(--g);color:#fff;border-radius:0 0 18px 18px;padding:clamp(26px,4vw,50px);margin-top:-110px;position:relative;display:grid;gap:30px;border-radius:18px}.c p{margin-top:14px}@media(min-width:860px){.pan .c{grid-template-columns:1.2fr 1fr}}
+.c form{background:#fff;color:#12302e;border-radius:12px;padding:24px}form{display:grid;gap:14px}label{display:grid;gap:5px;font-weight:600;font-size:.98rem}input,select,textarea{border:2px solid #b5d3ca;border-radius:8px;padding:12px;width:100%;background:#fff}
+.bt{background:var(--y);color:#12302e;border:0;border-radius:8px;padding:15px 24px;font-weight:700;text-decoration:none;display:inline-block}
+.s{padding:clamp(54px,8vw,100px) 0}.mint{background:var(--m)}
+.zz{display:grid;gap:26px;align-items:center;margin-top:48px}.zz img{width:100%;aspect-ratio:3/2;border-radius:18px}.zz p{margin-top:10px}@media(min-width:800px){.zz{grid-template-columns:1fr 1fr;gap:60px}.zz:nth-of-type(even) img{order:2}}
+.st{counter-reset:a;display:grid;gap:26px;margin-top:36px}.st li{counter-increment:a;padding-left:66px;position:relative}.st li::before{content:counter(a);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:var(--y);display:grid;place-items:center;font:700 1.4rem Zilla}@media(min-width:800px){.st{grid-template-columns:1fr 1fr;gap:34px 60px}}
+.tw{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.tw li{background:#fff;border-radius:8px;padding:10px 18px;font-weight:600}
+.cert{position:relative;max-width:440px}.cert img{width:100%;border-radius:12px}.cert figcaption{position:absolute;inset:0;display:grid;place-content:center;font-weight:600;color:#333}
+.gr{display:grid;grid-template-columns:1fr;gap:18px;margin-top:34px}.gr img{width:100%;border-radius:18px;aspect-ratio:4/3}@media(min-width:700px){.gr{grid-template-columns:1fr 1fr}}
+footer{background:var(--g);color:#d8ebe6;padding:44px 0}footer p{margin-top:10px;max-width:76ch}
